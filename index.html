@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conditional Statement</title>
+</head>
+<body>
+    <input type="number" autofocus placeholder="Enter your budget" id="userBudget">
+    <button onclick="checkLocation()">check</button>
+    <div id="show">destination</div>
+</body>
+<script>
+    const checkLocation = () => {
+        const budget = userBudget.value
+        if(budget==''){
+            alert('budget canot be empty')
+        } else if(budget>=3000000){
+            show.innerHTML='luxury Vacation'
+        }else if(budget<3000000 && budget>=1500000){
+            show.innerHTML='comfort with enjoyment vacation'
+        } else{
+           show.innerHTML='stay at home😏, broke ass'
+        }
+    } 
+    show.innerHTML=''
+</script>
+</html>

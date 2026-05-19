@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vacation Budget</title>
+</head>
+<body>
+    <input type="number" placeholder="Enter your budget" id="budget">
+    <button onclick="checkDestination()">check</button>
+    <div id="show">Destination shows here</div>
+</body>
+<script>
+    
+    function checkDestination() {
+        const accountBalance = Number(document.getElementById('budget').value)
+        let destination;
+        if (accountBalance >= 3000000) {
+            destination = 'mauritius, Qatar, Indonesia, Seychelles'
+            show.innerHTML = destination 
+        } else if (accountBalance >= 1500000 && accountBalance < 3000000) {
+            destination = 'mauritius, Kenya, Egypt'
+            show.innerHTML = destination  
+        } else if (accountBalance >= 800000 && accountBalance < 1500000) {
+            destination = 'Rwanda, Senegal, Accra (with better life)'
+            show.innerHTML = destination  
+        } else if (accountBalance >= 300000 && accountBalance < 800000) {
+            destination = 'Ghana (best option), Benin Republic'
+            show.innerHTML = destination  
+        } else if (accountBalance >= 100000 && accountBalance < 300000) {
+            destination = 'Lomein Togo (This is not luxery anymore, its change of environmentand breathe)'
+            show.innerHTML = destination  
+        } else if (accountBalance >= 50000 && accountBalance < 100000) {
+            destination = 'Ibadan, Abeokuta, Badagry'
+            show.innerHTML = destination  
+        } else if (accountBalance >= 20000 && accountBalance < 50000) {
+            destination = 'Lekki conservation centre, Oniru Beach, Elegushi Beach (If you are in Lagos)'
+            show.innerHTML = destination  
+        } else {
+            destination = 'Stay at Home, you go no where'
+            show.innerHTML = destination 
+        }
+    }
+</script>
+</html>
